@@ -1,6 +1,6 @@
 ﻿# Maltech SZ
 
-**Maltech SZ** — независимый C#-аналог оверлея аукциона STALCRAFT / STALZONE (по мотивам продукта Aigex Overlay). Собственный брендинг, свой код, работающий на ваших учётных данных STALCRAFT API. Не аффилирован с EXBO и с Aigex.
+**Maltech SZ** — независимый C#-аналог оверлея аукциона STALCRAFT / STALZONE. Собственный брендинг, свой код, работающий на ваших учётных данных STALCRAFT API. Не аффилирован с EXBO.
 
 Windows 10/11 · .NET 8 · WPF · ASP.NET Core · SQLite
 
